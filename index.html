@@ -57,7 +57,12 @@ async function copyDraft() {
 }
 document.getElementById('dice').addEventListener('click', generate);
 document.getElementById('copy').addEventListener('click', async () => { if (await copyDraft()) status.textContent = 'Review copied. Please ensure it reflects your actual stay.'; });
-document.getElementById('maps').addEventListener('click', async () => { const ok=await copyDraft(); window.open(mapsUrl, '_blank', 'noopener,noreferrer'); if(ok) status.textContent='Review copied and Google Maps opened. Paste it, choose your own rating, and submit it yourself.'; });
-lang.addEventListener('change', generate);
-generate();
+document.getElementById('maps').addEventListener('click', () => {
+  const copying = copyDraft();               // starts the copy immediately
+  const w = window.open(mapsUrl, '_blank');  // opens within the tap
+  if (w) { w.opener = null; } else { window.location.href = mapsUrl; }
+  copying.then(ok => {
+    if (ok) status.textContent = 'Review copied and Google opened. Paste it, choose your own rating, and submit it yourself.';
+  });
+});
 </script></body></html>
