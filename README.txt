@@ -1,5 +1,6 @@
 THE AURELIA STAYS — QR WEBSITE DEPLOYMENT PACKAGE
 
+
 This package is a WEBSITE, not an HTML download for guests. After hosting it at a public HTTPS URL, the QR code should point to that URL. When a guest scans the QR code, Chrome opens the webpage.
 
 FASTEST PUBLISHING OPTION — NETLIFY
