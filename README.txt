@@ -23,7 +23,6 @@ Google Maps does not let this separate webpage reliably select 5 stars, inject t
 
 Updated destination link: Google Travel search for The Aurelia Stays Varanasi.
 
-
 BRANDING UPDATE
 - aurelia-logo.jpg: logo shown at the top of the review page.
 - room-background.jpg: room photo used as a blurred full-page background.
